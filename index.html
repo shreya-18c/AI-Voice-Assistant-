@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f1b2d" />
+    <title>Voice Assistant</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <div class="badge">Browser Voice Assistant</div>
+        <h1>Talk. Ask. Get answers.</h1>
+        <p class="subtitle">Runs fully in your browser with no backend.</p>
+      </header>
+
+      <section class="panel">
+        <div class="controls">
+          <button id="toggleBtn" class="primary" type="button">Start Listening</button>
+          <button id="speakBtn" class="ghost" type="button">Speak Reply</button>
+        </div>
+        <div class="status" id="status">Idle</div>
+
+        <div class="card">
+          <div class="label">You said</div>
+          <div class="text" id="transcript">—</div>
+        </div>
+        <div class="card">
+          <div class="label">Assistant</div>
+          <div class="text" id="reply">—</div>
+        </div>
+
+        <div class="hints">
+          Try: "What time is it?", "What is today?", "Open settings", "Help"
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
